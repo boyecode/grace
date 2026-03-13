@@ -1,0 +1,145 @@
+body{
+margin:0;
+font-family:Poppins, sans-serif;
+background:#0f0f14;
+color:white;
+}
+
+.app{
+text-align:center;
+padding:40px 20px;
+position:relative;
+}
+
+/* background */
+
+.background{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 30%, #7b2ff7, transparent),
+radial-gradient(circle at 80% 70%, #f107a3, transparent);
+filter:blur(120px);
+z-index:-1;
+}
+
+/* hero */
+
+.hero{
+max-width:600px;
+margin:auto;
+}
+
+.name{
+font-size:60px;
+font-weight:600;
+}
+
+.subtitle{
+opacity:0.7;
+margin-bottom:20px;
+}
+
+.photo{
+width:180px;
+border-radius:50%;
+margin:20px auto;
+display:block;
+border:4px solid white;
+box-shadow:0 0 40px rgba(255,255,255,0.3);
+}
+
+/* button */
+
+.giftButton{
+
+background:linear-gradient(135deg,#7b2ff7,#f107a3);
+border:none;
+padding:14px 28px;
+border-radius:999px;
+font-size:16px;
+color:white;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.giftButton:hover{
+transform:scale(1.05);
+}
+
+/* message */
+
+.messageCard{
+
+margin:40px auto;
+max-width:500px;
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+line-height:1.6;
+
+}
+
+/* grid cards */
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+max-width:700px;
+margin:40px auto;
+
+}
+
+.card{
+
+background:rgba(255,255,255,0.08);
+padding:20px;
+border-radius:18px;
+backdrop-filter:blur(10px);
+
+}
+
+/* reasons */
+
+.reasons{
+max-width:700px;
+margin:auto;
+}
+
+.reasonGrid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+margin-top:20px;
+
+}
+
+.reasonGrid div{
+
+background:rgba(255,255,255,0.08);
+padding:15px;
+border-radius:14px;
+
+}
+
+/* mobile */
+
+@media (max-width:600px){
+
+.name{
+font-size:40px;
+}
+
+.photo{
+width:140px;
+}
+
+}

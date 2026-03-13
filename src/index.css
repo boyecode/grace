@@ -1,0 +1,48 @@
+/* Reset default browser styles */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* Make the app fill the screen */
+
+html, body, #root{
+height:100%;
+width:100%;
+}
+
+/* Default font */
+
+body{
+font-family: "Segoe UI", system-ui, sans-serif;
+background:#000;
+}
+
+/* Smooth scrolling */
+
+html{
+scroll-behavior:smooth;
+}
+
+/* Remove button outline on click */
+
+button{
+outline:none;
+border:none;
+}
+
+/* Make images responsive */
+
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+/* Prevent text selection on animations */
+
+.no-select{
+user-select:none;
+}
